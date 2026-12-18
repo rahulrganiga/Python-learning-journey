@@ -1,0 +1,37 @@
+# list
+item=["mn","mk","my","mk"]
+item1="mn"
+item2="mk"
+item3="my"
+print(item)
+print(item1,item2,item3)
+print(item[1])
+item.pop(0)
+item.append("me")
+item.remove("my")
+print(item)
+i=[1,"ab",True,[1,2,3]]
+print(i)
+#item.clear() clear whole item
+item.insert(1,"mb")
+print(item)
+item[0]="tr"
+print(item)
+l=[1,2,3,4,5]
+l2=l[0:3]
+print(l2)
+print(l[0::2])
+k=[4,5,6,2,3]
+s=sorted(k)
+print(s)
+y=sum(k)
+print(y)
+print(sorted(k))
+k.sort()
+print(k)
+k.reverse()
+print(k)
+m=[[1,2],[3,4]]#matrix
+print(m)
+print(m[0][1])
+print(type(m))
